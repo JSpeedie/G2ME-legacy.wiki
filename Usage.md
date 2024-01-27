@@ -4,7 +4,7 @@
 
 * [G2ME Usage](#g2me-usage)
 	* [The '0' flag](#the-0-flag)
-	* [The 'A' flag](#the-A-flag-1)
+	* [The 'A' flag](#the-a-flag)
 	* [The 'b' flag](#the-b-flag)
 	* [The 'B' flag](#the-b-flag-1)
 	* [The 'c' flag](#the-c-flag)
@@ -29,13 +29,13 @@
 * [G2ME-server Usage](#g2me-server-usage)
 	* [The 'p' flag](#the-p-flag)
 * [G2ME-client Usage](#g2me-client-usage)
-	* [The 'a' flag](#the-a-flag)
-	* [The 'C' flag](#the-C-flag)
-	* [The 'h' flag](#the-h-flag)
-	* [The 'M' flag](#the-M-flag)
-	* [The 'O' flag](#the-O-flag)
-	* [The 'p' flag](#the-p-flag)
-	* [The 'R' flag](#the-R-flag)
+	* [The 'a' flag](#the-a-flag-1)
+	* [The 'C' flag](#the-C-flag-2)
+	* [The 'h' flag](#the-h-flag-1)
+	* [The 'M' flag](#the-M-flag-2)
+	* [The 'O' flag](#the-O-flag-2)
+	* [The 'p' flag](#the-p-flag-1)
+	* [The 'R' flag](#the-R-flag-1)
 
 
 ## G2ME Usage
@@ -461,7 +461,7 @@ intention is that one can value different events more or less than others.
 ### The 'p' flag
 
 This flag takes an argument of a port number, specifying the port through which
-the server should be accessed. This flag \fBmust\fP be specified.
+the server should be accessed. This flag **must** be specified.
 
 
 ## G2ME-client Usage

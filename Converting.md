@@ -4,7 +4,7 @@
 
 * [Converting Challonge Brackets](#converting-challonge-brackets)
     * [Step 1: Configuring API Access](#step-1-configuring-api-access)
-    * [Step 2: Acquiring Bracket Data and Adjusting it for G2ME](step-2-acquiring-bracket-data-and-adjusting-it-for-g2me)
+    * [Step 2: Acquiring Bracket Data and Adjusting it for G2ME](#step-2-acquiring-bracket-data-and-adjusting-it-for-g2me)
 * [Converting Smash.gg Events](#converting-smashgg-events)
 
 
