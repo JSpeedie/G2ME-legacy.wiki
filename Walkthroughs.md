@@ -12,7 +12,7 @@
     * [5. Output a given players full Glicko2 history](#5-output-a-given-players-full-glicko2-history)
     * [6. Create a ranking of players who have attended at least *x* events](#6-create-a-ranking-of-players-who-have-attended-at-least-x-events)
     * [7. Create a ranking of a specified list of players](#7-create-a-ranking-of-a-specified-list-of-players)
-    * [8. Get a given player's head-to-heads/records against other players](#8-get-a-given-player's-head-to-headsrecords-against-other-players)
+    * [8. Get a given player's head-to-heads/records against other players](#8-get-a-given-players-head-to-headsrecords-against-other-players)
     * [9. Print matchup data for all the players in the system](#9-print-matchup-data-for-all-the-players-in-the-system)
 * [Using the GUI](#using-the-gui)
 
