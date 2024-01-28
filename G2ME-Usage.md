@@ -41,7 +41,7 @@ Glicko2 calculations.
 
 ### The 'A' flag
 
-`G2ME -A Julian`
+`G2ME -A Cedric`
 
 Stands for "events **A**ttended". Takes one argument in the form of a player
 file, and prints the names of all the events this player attended that were
@@ -75,11 +75,11 @@ entry will never appear in any player file as it is unnecessary)).
 An example bracket file:
 
 ```
-Bilal Julian 0 3 14 9 2017
-Jon Jonah 3 1 14 9 2017
-Steven Andrew 3 2 14 9 2017
-Isaiah Santos 3 0 14 9 2017
-Ron Julian 4 3 14 9 2017
+Hussein Victoria 0 3 14 9 2017
+Ayman Cedric 3 1 14 9 2017
+Siobhan Kevin 3 2 14 9 2017
+Odonna Santos 3 0 14 9 2017
+Jayden Victoria 4 3 14 9 2017
 ```
 
 ### The 'B' flag
@@ -106,17 +106,17 @@ for line i in season.sea
 Example contents of `season.sea`:
 
 ```
-TSE1
-TSE2
-TT1
-TT2
-TSE3
-TT3
+MonthlyTournament1
+MonthlyTournament2
+Weekly1
+Weekly2
+MonthlyTournament3
+Weekly3
 ```
 
 ### The 'c' flag
 
-`G2ME -c JohnSmith`
+`G2ME -c Kevin`
 
 This flag takes one input in the form of a player file path. G2ME will then
 output the number of non-RD adjustment entries that player has. The purpose of
@@ -131,29 +131,29 @@ Stands for **C**SV-head-to-heads. This flag takes no arguments and outputs a
 csv-style "spreadsheet" of player head-to-head data. It's useful for turning the
 data into a spreadsheet or for use with spreadsheet software.
 
-* This flag can be used with the `-m`, and `-f` flags.
+* This flag can be used with the `-f`, and `-m` flags.
 
 The data is read left to right. For instance, in the example below, we find
-that Julian has 3 wins, 0 ties and 0 losses to Ash, has beaten Bilal 3 times,
-tied 0 times and lost 4 times.
+that Victoria has 3 wins, 0 ties and 0 losses to Maria, has beaten Hussein 3
+times, tied with him 0 times and lost to him 4 times.
 
 ```
 $ G2ME -m 8 -C
-,Bilal,Ash,Andrew,Julian,
-Bilal,-,2-0-0,3-0-0,4-0-3,
-Ash,0-0-2,-,1-0-1,0-0-3,
-Andrew,0-0-3,1-0-1,-,0-0-3,
-Julian,3-0-4,3-0-0,3-0-0,-,
+,Hussein,Maria,Kevin,Victoria,
+Hussein,-,2-0-0,3-0-0,4-0-3,
+Maria,0-0-2,-,1-0-1,0-0-3,
+Kevin,0-0-3,1-0-1,-,0-0-3,
+Victoria,3-0-4,3-0-0,3-0-0,-,
 ```
 
 which in a spreadsheet takes the form of:
 
-|            | Bilal | Ash   | Andrew | Julian |
-|:-----------|:-----:|:-----:|:------:|:------:|
-| **Bilal**  | -     | 2-0-0 | 3-0-0  | 4-0-3  |
-| **Ash**    | 0-0-2 | -     | 1-0-1  | 0-0-3  |
-| **Andrew** | 0-0-3 | 1-0-1 | -      | 0-0-3  |
-| **Julian** | 3-0-4 | 3-0-0 | 3-0-0  | -      |
+|              | Hussein | Maria | Kevin  | Victoria |
+|:-------------|:-------:|:-----:|:------:|:--------:|
+| **Hussein**  | -       | 2-0-0 | 3-0-0  | 4-0-3    |
+| **Maria**    | 0-0-2   | -     | 1-0-1  | 0-0-3    |
+| **Kevin**    | 0-0-3   | 1-0-1 | -      | 0-0-3    |
+| **Victoria** | 3-0-4   | 3-0-0 | 3-0-0  | -        |
 
 ### The 'd' flag
 
@@ -183,7 +183,7 @@ to by a previous `-d` flag.
 Stands for **f**ilter. Takes one argument in the form of a path to a filter
 file. This flag has no effect unless it precedes certain output flags.
 
-* This flag can be used with the `-C`, `-h`, `-o`, `-O`, `-M`, or `-R` output
+* This flag can be used with the `-C`, `-h`, `-M`, `-o`, `-O`, or `-R` output
   flags.
 
 This flag is used in conjunction with the select output flags to filter the
@@ -193,12 +193,12 @@ name of a player in the current `G2ME` system.
 An example input file:
 
 ```
-Bilal
-Julian
-Steven
-Jon
-Isaiah
-Andrew
+Hussein
+Victoria
+Jaeyun
+Ayman
+Odonna
+Kevin
 ```
 
 ### The 'g' flag
@@ -225,29 +225,29 @@ general, but each is large (best of 5s, 7s, and so on).
 
 ### The 'h' flag
 
-`G2ME -h Julian`
+`G2ME -h Victoria`
 
 Stands for **H**istory. Takes one argument in the form of a player
 file, and prints the outcome history of the player, including their Glicko2
 history.
 
-* This flag can be used with the `-m`, or`-f` flags.
+* This flag can be used with the `-f`, or`-m` flags.
 
 * This flag can be used with the `-v` flag, for more information in the output.
 
 Example output (from command above):
 
 ```
-Julian  Mirza   1698.8   69.3  0.059960  0-3  24/11/2017  TT7
-Julian  Jonah   1694.1   69.3  0.059959  0-2  1/12/2017   TT8
-Julian  Andrew  1698.8   69.3  0.059957  2-1  1/12/2017   TT8
-Julian  Edward  1710.7   68.8  0.059957  2-1  1/12/2017   TT8
-Julian  Mirza   1700.3   68.3  0.059955  1-3  1/12/2017   TT8
+Victoria  Pranav   1698.8   69.3  0.059960  0-3  24/11/2017  Weekly1
+Victoria  Cedric   1694.1   69.3  0.059959  0-2  1/12/2017   Weekly2
+Victoria  Richard  1698.8   69.3  0.059957  2-1  1/12/2017   Weekly2
+Victoria  Mateo    1710.7   68.8  0.059957  2-1  1/12/2017   Weekly2
+Victoria  Pranav   1700.3   68.3  0.059955  1-3  1/12/2017   Weekly2
 ```
 
 ### The 'k' flag
 
-`G2ME -b examples/example1 -k -b examples/example2`
+`G2ME -b examples/TEST1 -k -b examples/TEST2`
 
 Stands for **k**eep-player-data. Takes no arguments. By default, `G2ME` deletes
 every file in `player_dir` removing the usual step of `$ rm .players/*`, but if
@@ -263,7 +263,7 @@ an argument and filters out players from output that have not attended at least
 that many events.  This flag has no effect unless it precedes certain output
 flags.
 
-* This flag can be used with the `-C`, `-h`, `-o`, `-O`, `-M`, and `-R` output
+* This flag can be used with the `-C`, `-h`, `-M`, `-o`, `-O`, and `-R` output
 flags.
 
 This flag is useful for outputting a meaningful ranking that won't have the
@@ -276,21 +276,21 @@ people who only showed up once or twice.
 Stands for **M**atchup table. This flag takes no arguments, and outputs the
 head-to-head records of all the players in the system.
 
-* This flag can be used with the `-m`, and `-f` flags.
+* This flag can be used with the `-f`, and `-m` flags.
 
 Example output:
 
 ```
-         Ash     Bilal   Jonah   Julian  
-   Ash   -       0-0-2   -       0-0-3   
- Bilal   2-0-0   -       0-0-2   4-0-3   
- Jonah   -       2-0-0   -       4-0-0   
-Julian   3-0-0   3-0-4   0-0-4   -       
+           Maria   Hussein   Cedric   Victoria
+   Maria   -       0-0-2     -        0-0-3   
+ Hussein   2-0-0   -         0-0-2    4-0-3   
+  Cedric   -       2-0-0     -        4-0-0   
+Victoria   3-0-0   3-0-4     0-0-4    -       
 ```
 
 ### The 'n' flag
 
-`G2ME -n -R Julian`
+`G2ME -n -R Madison`
 
 Stands for **n**o-colour. This flag takes no arguments. By default, `G2ME` will
 colour certain outputs to make interpretation easier. This flag disables that.
@@ -313,31 +313,24 @@ can never have ties.
 ### The 'o' flag
 
 ```
-G2ME -o 2017pr
+G2ME -o examplePR 
 ```
 
 Stands for **o**utput-path.  Takes an argument of a file path where a ranking
 is to be written.  This flag outputs a sorted list of all the players in the
 system from highest Glicko2 rating to lowest to the file specified by the flag.
 
-* This flag can be used with the `-m`, or`-f` flags.
+* This flag can be used with the `-f`, or `-m` flags.
 
 * This flag can be used with the `-v` flag, for more information in the output.
 
-Example file contents (aka `2017pr` after running the command above):
+Example file contents (aka `examplePR` after running the command above):
 
 ```
-   Jon  2096.9   86.4  0.05998253
- Jonah  1952.7   78.9  0.05997614
-Isaiah  1868.1   81.7  0.05997935
-  Josh  1855.0   84.5  0.05997642
- Mirza  1769.3   79.0  0.05997854
-Julian  1700.3   68.3  0.05995536
- Bilal  1696.7   68.9  0.05997426
-Edward  1664.1   83.9  0.05998085
-Jerome  1622.1   89.0  0.05999465
- Kriss  1580.9   84.8  0.05997963
-  Theo  1579.3   97.0  0.05997789
+TheBestPlayer  1791.9  247.5  0.05999983
+  AGoodPlayer  1564.6  245.8  0.05999914
+ AnOkayPlayer  1383.4  286.9  0.05999919
+   ABadPlayer  1383.4  286.9  0.05999919
 ```
 
 ### The 'O' flag
@@ -351,46 +344,39 @@ players in the system from highest Glicko2 rating, to lowest to stdout. The
 output of this flag is the exact same as contents of the file written to by
 calling `G2ME -o [some_file]`.
 
-* This flag can be used with the `-m`, and `-f` flags.
+* This flag can be used with the `-f`, and `-m` flags.
 
 * This flag can be used with the `-v` flag, for more information in the output.
 
 Example output:
 
 ```
-   Jon  2096.9   86.4  0.05998253
- Jonah  1952.7   78.9  0.05997614
-Isaiah  1868.1   81.7  0.05997935
-  Josh  1855.0   84.5  0.05997642
- Mirza  1769.3   79.0  0.05997854
-Julian  1700.3   68.3  0.05995536
- Bilal  1696.7   68.9  0.05997426
-Edward  1664.1   83.9  0.05998085
-Jerome  1622.1   89.0  0.05999465
- Kriss  1580.9   84.8  0.05997963
-  Theo  1579.3   97.0  0.05997789
+TheBestPlayer  1791.9  247.5  0.05999983
+  AGoodPlayer  1564.6  245.8  0.05999914
+ AnOkayPlayer  1383.4  286.9  0.05999919
+   ABadPlayer  1383.4  286.9  0.05999919
 ```
 
 ### The 'R' flag
 
-`G2ME -R Julian`
+`G2ME -R Pranav`
 
-Stands for "get **R**ecords". The `-R` flag takes a player file, and prints
-the set (or game, if you used the `-g` flag to run the brackets) counts for the
-given player against every player they have played that the system knows about.
-Most useful for getting stats for commentary or for smack talking :^].
+This flag takes a player file, and prints the set (or game, if you used the
+`-g` flag to run the brackets) counts for the given player against every
+player they have played that the system knows about. Most useful for getting
+stats.
 
-* This flag can be used with the `-m`, and `-f` flags.
+* This flag can be used with the `-f`, and `-m` flags.
 
 * This flag can be used with the `-v` flag, for more information in the output.
 
 Example output:
 
 ```
-Julian vs Jon = 0-0-3
-Julian vs Theo = 9-0-0
-Julian vs Bilal = 1-0-3
-Julian vs John = 4-0-0
+Odonna vs Valerie = 0-0-3
+Odonna vs Pranav = 9-0-0
+Odonna vs Richard = 1-0-3
+Odonna vs James = 4-0-0
 ```
 
 ### The 's' flag
