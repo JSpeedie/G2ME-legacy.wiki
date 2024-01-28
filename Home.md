@@ -2,7 +2,7 @@
 
 Welcome to the homepage of the G2ME wiki!
 
-There are x sections underwhich all the wiki content is divided:
+There are 5 main sections underwhich all the wiki content is divided:
 
 * [[Walkthroughs and Examples|Walkthroughs]]
 * [[Usage|Usage]]
@@ -10,6 +10,7 @@ There are x sections underwhich all the wiki content is divided:
     * [[G2ME Server Usage|G2ME Server Usage]]
     * [[G2ME Client Usage|G2ME Client Usage]]
 * [[Converting Tournaments into Suitable Input|Converting]]
+* [[File Formats|File Formats]]
 
 # Table of Contents
 
