@@ -14,6 +14,10 @@
     * [7. Create a ranking of a specified list of players](#7-create-a-ranking-of-a-specified-list-of-players)
     * [8. Get a given player's head-to-heads/records against other players](#8-get-a-given-players-head-to-headsrecords-against-other-players)
     * [9. Print matchup data for all the players in the system](#9-print-matchup-data-for-all-the-players-in-the-system)
+* [Using G2ME over the Network](#using-g2me-over-the-network)
+    * [Connecting to the server from a client running on the same computer](#connecting-to-the-server-from-a-client-running-on-the-same-computer)
+    * [Connecting to the server from a computer on the same local network](#connecting-to-the-server-from-a-computer-on-the-same-local-network)
+    * [Connecting to the server from a computer not on the local network](#connecting-to-the-server-from-a-computer-not-on-the-local-network)
 * [Using the GUI](#using-the-gui)
 
 
@@ -231,6 +235,73 @@ $ G2ME -M
  AnOkayPlayer   -            0-0-1         -              -
 TheBestPlayer   1-0-0        1-0-0         -              -
 ```
+
+
+## Using G2ME over the Network
+
+### Connecting to the server from a client running on the same computer
+
+If you want to connect to `G2ME-server` from the same computer the server
+is running on, then you simply need to use `127.0.0.1` as the address. For
+example, first we start the server:
+
+```
+$ ./G2ME-server -p 4567
+```
+
+```
+$ ./G2ME-client -a 127.0.0.1 -p 4567 -h TheBestPlayer
+```
+
+This sort of communication between two processes on the same computer is
+typically only used for testing.
+
+### Connecting to the server from a computer on the same local network
+
+If you want to connect to `G2ME-server` from a computer that is on the same
+local network as the server , then we need to use the server's IP address in
+our client requests. For example, first let's find the server's IP:
+
+```
+$ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host noprefixroute 
+       valid_lft forever preferred_lft forever
+2: eno2: <NO-CARRIER,BROADCAST,MULTICAST,UP> mtu 1500 qdisc fq_codel state DOWN group default qlen 1000
+    link/ether 00:d8:61:59:63:2a brd ff:ff:ff:ff:ff:ff
+    altname enp0s31f6
+3: wlo1: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether a4:c3:f0:78:d3:4f brd ff:ff:ff:ff:ff:ff
+    altname wlp0s20f3
+    inet 10.88.111.10/24 brd 10.88.111.255 scope global dynamic noprefixroute wlo1
+       valid_lft 44791sec preferred_lft 44791sec
+    inet6 fe80::a10f:c8b4:28a5:eb86/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+```
+
+Here we see the `inet` value for `wlo1` is specified, is non-`127.0.0.1`.
+Further, I happen to know that for this machine, this is the network device
+through which it accesses the network. Therefore the local IP address of the
+server is `10.88.111.10`. We can now start the server...
+
+```
+$ ./G2ME-server -p 4567
+```
+
+... and from our other computer, request some data:
+
+```
+$ ./G2ME-client -a 10.88.111.10 -p 4567 -h TheBestPlayer
+TheBestPlayer  ABadPlayer   1662.3  290.3  0.060000  3-0  28/3/2018  example1
+TheBestPlayer  AGoodPlayer  1791.9  247.5  0.060000  3-2  28/3/2018  example1
+```
+
+### Connecting to the server from a computer not on the local network
+
+[needs to be tested]
 
 
 ## Using the GUI
