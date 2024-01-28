@@ -5,15 +5,16 @@
 * [Loading the System with Data (via a bracket)](#loading-the-system-with-data-via-a-bracket)
 * [Loading the System with Data (via a season)](#loading-the-system-with-data-via-a-season)
 * [Getting Information from the Loaded System](#getting-information-from-the-loaded-system)
-    * [1. Get the names of the events a given player has attended](#1.-get-the-names-of-the-events-a-given-player-has-attended)
-    * [2. Get the number of outcomes a player has been involved in](#2.-get-the-number-of-outcomes-a-player-has-been-involved-in)
-    * [3. Output a csv-style "spreadsheet" of player matchup data](#3.-output-a-csv-style-"spreadsheet"-of-player-matchup-data)
-    * [4. Store and calculate data using games rather than sets as the outcome unit](#4.-store-and-calculate-data-using-games-rather-than-sets-as-the-outcome-unit)
-    * [5. Output a given players full Glicko2 history](#5.-output-a-given-players-full-glicko2-history)
-    * [6. Create a ranking of players who have attended at least *x* events](#6.-create-a-ranking-of-players-who-have-attended-at-least-*x*-events)
-    * [7. Create a ranking of a specified list of players](#7.-create-a-ranking-of-a-specified-list-of-players)
-    * [8. Get a given player's head-to-heads/records against other players](#8.-get-a-given-player's-head-to-heads/records-against-other-players)
-    * [9. Print matchup data for all the players in the system](#9.-print-matchup-data-for-all-the-players-in-the-system)
+    * [1. Get the names of the events a given player has attended](#1-get-the-names-of-the-events-a-given-player-has-attended)
+    * [2. Get the number of outcomes a player has been involved in](#2-get-the-number-of-outcomes-a-player-has-been-involved-in)
+    * [3. Output a csv-style "spreadsheet" of player matchup data](#3-output-a-csv-style-"spreadsheet"-of-player-matchup-data)
+    * [4. Store and calculate data using games rather than sets as the outcome unit](#4-store-and-calculate-data-using-games-rather-than-sets-as-the-outcome-unit)
+    * [5. Output a given players full Glicko2 history](#5-output-a-given-players-full-glicko2-history)
+    * [6. Create a ranking of players who have attended at least *x* events](#6-create-a-ranking-of-players-who-have-attended-at-least-*x*-events)
+    * [7. Create a ranking of a specified list of players](#7-create-a-ranking-of-a-specified-list-of-players)
+    * [8. Get a given player's head-to-heads/records against other players](#8-get-a-given-player's-head-to-heads/records-against-other-players)
+    * [9. Print matchup data for all the players in the system](#9-print-matchup-data-for-all-the-players-in-the-system)
+* [Using the GUI](#Using the GUI)
 
 
 ## Loading the System with Data (via a bracket)
@@ -232,23 +233,7 @@ TheBestPlayer   1-0-0        1-0-0         -              -
 ```
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### GUI Walkthrough
+## Using the GUI
 
 To launch the Java GUI you can run:
 
@@ -256,7 +241,7 @@ To launch the Java GUI you can run:
 $ java -jar out/artifacts/graphicalG2ME.jar
 ```
 
-#### Settings tab
+### Settings tab
 
 Once the GUI appears, it should show the "Settings" tab. Make sure everything is
 configured correctly, bearing in mind both that if any of the filepaths are
@@ -265,7 +250,7 @@ auto-configure these values. Click the "Save" button if you or the
 auto-configuration changed anything, and you should be ready to use the G2ME
 through the GUI.
 
-##### Power Rankings tab
+### Power Rankings tab
 
 You can generate a power ranking (i.e. an ordered list of players from highest
 to lowest Glicko2 rating) in the "Power Rankings" tab. You can specify a
@@ -276,7 +261,7 @@ selecting which players can appear in the list by specifying a filter file
 there is data in the G2ME system, you can then produce the ratings list by
 clicking the "Generate Power Rankings" button.
 
-#### Player Info tab
+### Player Info tab
 
 On the "Player Info" tab, you can produce information about individual players.
 Selecting one player, the types of information that can be produced include: a
@@ -303,7 +288,7 @@ hand selecting which players can appear in the table or CSV by specifying a
 filter file (just like the `-f` flag) via the "Browse for Filter File..."
 button.
 
-#### Run Brackets tab
+### Run Brackets tab
 
 Here you can produce data for the G2ME system by running seasons or brackets.
 You can type out a bracket or season and then in the main text box and then use
