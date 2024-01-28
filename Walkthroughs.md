@@ -14,7 +14,7 @@
     * [7. Create a ranking of a specified list of players](#7-create-a-ranking-of-a-specified-list-of-players)
     * [8. Get a given player's head-to-heads/records against other players](#8-get-a-given-player's-head-to-heads/records-against-other-players)
     * [9. Print matchup data for all the players in the system](#9-print-matchup-data-for-all-the-players-in-the-system)
-* [Using the GUI](#Using the GUI)
+* [Using the GUI](#using-the-gui)
 
 
 ## Loading the System with Data (via a bracket)
