@@ -20,6 +20,15 @@ this-and-that.  To get the data we need for this program, we must submit a
 proper API request to challonge. *This requires having a challonge account*, and
 in some cases, it requires using the account that created the tournament.
 
+### Step 0: Entering the Bracket Conversion Directory
+
+First we'll enter the bracket conversion directory that contains all the
+bracket conversion tools:
+
+```bash
+cd bracket_conversion/
+```
+
 ### Step 1: Configuring API Access
 
 You only have to do this once. Open up `convchallonge.py` in your favourite
@@ -79,12 +88,39 @@ player data in the system*, make sure to use the `-k` flag!
 
 ## Converting Smash.gg Events
 
-This repo contains the file `dlsmashgg.js` which is a Node-based interactive
+This repo contains a file `dlsmashgg.js` which is a Node-based interactive
 command line app that allows the user to convert all the events (brackets,
 pools, etc.) at a tournament to `G2ME` compliant bracket file(s). The user
 will have to install `node` and `npm`, and ensure they have all the app
-dependencies by running `npm install` in the directory of this file. Here's an
-example:
+dependencies by running `npm install` in the directory of this file.
+
+### Step 0: Entering the Bracket Conversion Directory
+
+First we'll enter the bracket conversion directory that contains all the
+bracket conversion tools:
+
+```bash
+cd bracket_conversion/
+```
+
+### Step 1. Installing the Dependencies
+
+```bash
+# Install node.js and npm using your distribution's package manager. For Arch,
+# it would look like this:
+sudo pacman -S nodejs npm
+```
+
+With `node` and `npm` installed, we can install the specific `npm` dependencies
+of the script by running the following in the bracket conversion directory:
+
+```bash
+npm install
+```
+
+### Step 2. Running the Interactive Bracket Converter
+
+With all the dependencies installed, we can now run the interactive script:
 
 ```
 $ node dlsmashgg.js
