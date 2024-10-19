@@ -309,7 +309,7 @@ TheBestPlayer  AGoodPlayer  1791.9  247.5  0.060000  3-2  28/3/2018  example1
 To launch the Java GUI you can run:
 
 ```
-$ java -jar out/artifacts/graphicalG2ME.jar
+$ java -jar java_gui/out/artifacts/graphicalG2ME.jar
 ```
 
 ### Settings tab
